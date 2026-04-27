@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝐍𝐀𝐑𝐔𝐓𝐎 𝐗 𝐢𝐎𝐒</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <script src="key.js" defer></script>
+</head>
+<body>
+    <div class="notification" id="notification"></div>
+
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="brand">
+                <span class="dot"></span>
+                <div>
+                    <strong>𝐍𝐀𝐑𝐔𝐓𝐎 𝐗 𝐢𝐎𝐒</strong>
+                    <small>Trợ Năng Naruto Độc Quyền IOS</small>
+                </div>
+            </div>
+            <div class="top-actions">
+                <span class="pill pill-live">TRỰC TUYẾN</span>
+                <button class="ghost-btn" type="button" onclick="openSupportModal()">Hỗ Trợ</button>
+            </div>
+        </header>
+
+        <header class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">𝐍𝐀𝐑𝐔𝐓𝐎 𝐗 𝐢𝐎𝐒</span>
+                <h1 class="hero-title">
+                    Bộ Điều Khiển <span class="hero-highlight">Free Fire</span> Chuyên Nghiệp
+                </h1>
+                <p class="hero-subtitle">Bảng Điều Khiển Tối Ưu Độc Quyền IOS Được ADMIN ATTILA Giám Sát FPS Tinh Chỉnh Cấu Hình Nhanh Chỉ Trong 1 Chạm</p>
+                <div class="hero-grid">
+                    <div class="hero-card">
+                        <p class="meta-label">ADMIN</p>
+                        <strong>SHOP ATTILA</strong>
+                        <small>Chế Độ Toàn Quyền</small>
+                    </div>
+                    <div class="hero-card">
+                        <p class="meta-label">Phiên Bản</p>
+                        <strong>1.118</strong>
+                        <small>Phiên Bản Update Toàn Diện</small>
+                    </div>
+                    <div class="hero-card">
+                        <p class="meta-label">Bảo Vệ</p>
+                        <strong>Key Guard</strong>
+                        <small>VSH TECH API</small>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-actions"></div>
+        </header>
+
+        <main id="dashboard" class="dashboard hidden-content">
+            <section id="main-menu" class="panel system-panel hidden-content">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Hiệu Hiệu Suất Thời Gian Thực</p>
+                        <h3>Trạng Thái Hệ Thống</h3>
+                    </div>
+                    <span class="pill pill-live">TRỰC TIẾP</span>
+                </div>
+
+                <div class="stat-grid">
+                    <div class="stat-card">
+                        <svg class="progress-ring" viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                            <circle id="cpu-progress" class="progress-circle" cx="50" cy="50" r="40"></circle>
+                        </svg>
+                        <div class="stat-details">
+                            <span class="stat-label">CPU</span>
+                            <span class="stat-value" id="cpu-percent">25%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <svg class="progress-ring" viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                            <circle id="ram-progress" class="progress-circle" cx="50" cy="50" r="40"></circle>
+                        </svg>
+                        <div class="stat-details">
+                            <span class="stat-label">RAM</span>
+                            <span class="stat-value" id="ram-percent">0%</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <svg class="progress-ring" viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="40"></circle>
+                            <circle id="network-progress" class="progress-circle" cx="50" cy="50" r="40"></circle>
+                        </svg>
+                        <div class="stat-details">
+                            <span class="stat-label">NETWORK</span>
+                            <span class="stat-value" id="network-percent">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Tuỳ Chọn Nhanh</p>
+                        <h3>Chế Độ / Tinh Chỉnh</h3>
+                    </div>
+                </div>
+
+                <div class="feature-list">
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐀𝐈𝐌𝐋𝐎𝐂𝐊 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Khoá Tâm Bám Đầu</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐅𝐄𝐀𝐓𝐇𝐄𝐑 𝐀𝐈𝐌 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Nhẹ Tâm</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐐𝐔𝐈𝐂𝐊 𝐒𝐖𝐈𝐏𝐄 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Nhạy Màn</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐒𝐓𝐄𝐀𝐃𝐘 𝐇𝐎𝐋𝐃 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Đầm Tâm</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐀𝐍𝐂𝐇𝐎𝐑 𝐀𝐈𝐌 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Ghìm Tâm</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐒𝐇𝐀𝐊𝐄 𝐅𝐈𝐗 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Fix Rung</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="feature">
+                        <div class="feature-info">
+                            <div class="feature-name">𝐇𝐄𝐀𝐃 𝐅𝐈𝐗 𝐑𝐄𝐆𝐄𝐃𝐈𝐓</div>
+                            <div class="feature-desc">Fix Lố</div>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel insights-panel">
+                <div class="network-card">
+                    <div class="net-metrics">
+                        <div class="net-chip">
+                            <span class="net-label">Ping</span>
+                            <span class="net-value" id="pingValue">-- ms</span>
+                        </div>
+                        <div class="net-chip">
+                            <span class="net-label">Jitter</span>
+                            <span class="net-value" id="jitterValue">-- ms</span>
+                        </div>
+                        <div class="net-chip">
+                            <span class="net-label">Loss</span>
+                            <span class="net-value" id="lossValue">-- %</span>
+                        </div>
+                    </div>
+                    <div class="activity-log" id="activityLog"></div>
+                </div>
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Giám Sát Thời Gian Thực</p>
+                        <h3>Luồng FPS Trực Tiếp</h3>
+                    </div>
+                    <span class="pill pill-soft">Đang Truyền</span>
+                </div>
+                <div class="fps-card">
+                    <div class="chart-box">
+                        <div class="fps-labels">
+                            <span class="max-fps">144 FPS</span>
+                            <span id="currentFps">60 FPS</span>
+                            <span class="min-fps">30 FPS</span>
+                        </div>
+                        <div class="chart-grid"></div>
+                        <svg id="fpsChartSVG" viewBox="0 0 360 200" preserveAspectRatio="none">
+                            <polyline id="fpsLine" points=""></polyline>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="game-launch-card">
+                    <div class="section-heading compact">
+                        <div>
+                            <p class="eyebrow">Trình Khởi Chạy</p>
+                            <h3>KHỞI CHẠY NARUTO IOS TẠI</h3>
+                        </div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn-launch" type="button" onclick="openFreeFire()">FREE FIRE</button>
+                        <button class="btn-launch" type="button" onclick="openFreeFireMax()">FREE FIRE MAX</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="footer">© 2025 BẢNG QUYỀN SHOP ATTILA</div>
+    </div>
+
+    <div id="supportModal" class="support-modal">
+        <div class="support-dialog">
+            <div class="support-header">
+                <div>
+                    <p class="eyebrow">Hỗ Trợ Nhanh</p>
+                    <h3>Liên Hệ Admin</h3>
+                </div>
+                <button class="close-modal" onclick="closeSupportModal()">x</button>
+            </div>
+            <p class="support-desc">Chọn Kênh Liên Hệ Nhanh Nhất Admim Sẽ Nhanh Chóng Trả Lời</p>
+            <div class="support-actions">
+                <a class="support-btn fb" href="https://www.facebook.com/vtzan.1711" target="_blank" rel="noreferrer">Facebook</a>
+                <a class="support-btn zalo" href="https://zalo.me/0588196265" target="_blank" rel="noreferrer">Zalo</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
